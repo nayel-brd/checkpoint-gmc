@@ -1,0 +1,31 @@
+ALGORITHM CHECKPOINT
+VAR
+    c:CHAR
+    lenght, words, vowels:INTEGER
+BEGIN
+    write("Enter your sentence ending by a point: ")
+
+    lenght = 0
+    words = 1
+    vowels = 0
+
+    DO 
+
+        read(c)
+
+        lenght += 1
+
+        IF (c = " ") THEN
+            words += 1
+        END_IF
+
+        IF (c="a" || c="e" || c="i" || c="o" || c="u" || c="y" || c="A" || c="E" || c="I" || c="O" || c="U" || c="Y") THEN
+            vowels += 1
+        END_IF
+
+    WHILE (c != ".")
+
+    write("Lenght = ";lenght)
+    write("Words = ",words)
+    write("Vowels = ",vowels)
+END
