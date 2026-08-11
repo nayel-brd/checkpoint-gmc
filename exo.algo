@@ -1,7 +1,7 @@
 ALGORITHM CHECKPOINT
 VAR
     c:CHAR
-    lenght, words, vowels:INTEGER
+    length, words, vowels:INTEGER
 BEGIN
     write("Enter your sentence ending by a point: ")
 
@@ -9,23 +9,29 @@ BEGIN
     words = 1
     vowels = 0
 
+// Read each character of the sentence
     DO 
 
         read(c)
 
-        lenght += 1
+    // Count the characters except the final point
+        IF (c != ".") THEN
+        length += 1
+            END_IF
 
+    // Count the words using spaces
         IF (c = " ") THEN
             words += 1
         END_IF
-
+    // Count the vowels
         IF (c="a" || c="e" || c="i" || c="o" || c="u" || c="y" || c="A" || c="E" || c="I" || c="O" || c="U" || c="Y") THEN
             vowels += 1
         END_IF
 
     WHILE (c != ".")
 
-    write("Lenght = ";lenght)
+// Display the results
+    write("Length = ";length)
     write("Words = ",words)
     write("Vowels = ",vowels)
 END
